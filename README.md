@@ -17,6 +17,7 @@ Maintained list of vulnerabilities reported by Divergence Team.
 | Reported — issue [#4611](https://github.com/codalab/codalab-worksheets/issues/4611) | — | CodaLab Worksheets #4611 | `codalab-worksheets` <= 1.7.7 | Path traversal: `un_tar_directory()` containment check prefix bypass | Mirko Stevic, Antonio Tinelli, Divergence Team |
 | Reported — issue [#239](https://github.com/alephdata/memorious/issues/239) | — | Memorious #239 | `memorious` <= 2.6.5 | Path traversal in `extract_tar()` via nested `..` segments | Mirko Stevic, Antonio Tinelli, Divergence Team |
 | Private report — triage | — | [GHSA-3f4c-crwp-9x84](https://github.com/glotzerlab/signac/security/advisories/GHSA-3f4c-crwp-9x84) | `signac` <= 2.4.2 (Python < 3.12) | Tar path traversal in `import_into_project()` (`tarfile.extractall` without filter) | Mirko Stevic, Antonio Tinelli, Divergence Team |
+| Private report — triage (critical 9.8) | — | [GHSA-vw73-g34q-r74c](https://github.com/Stefal/rtkbase/security/advisories/GHSA-vw73-g34q-r74c) | `rtkbase` <= 2.7.1 | Update archive upload → root code execution / tar path traversal | Mirko Stevic, Antonio Tinelli, Divergence Team |
 
 _Last updated: 2026-12-23. Update this table whenever a report status changes or a CVE ID is assigned._
 
