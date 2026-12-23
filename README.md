@@ -22,6 +22,7 @@ Maintained list of vulnerabilities reported by Divergence Team.
 | Private report — triage (High 8.1, embargoed) | — | private advisory | `bunkerweb` | Embargoed — details on advisory publication | Mirko Stevic, Antonio Tinelli, Divergence Team |
 | Private report — triage (critical 9.8, embargoed) | — | private advisory | `openwrt/asu` | Embargoed — details on advisory publication | Mirko Stevic, Antonio Tinelli, Divergence Team |
 | Private report — triage (critical 9.9, embargoed) | — | private advisory | `bentoml/BentoML` | Embargoed — details on advisory publication | Mirko Stevic, Antonio Tinelli, Divergence Team |
+| Private report — triage (critical 10.0, embargoed) | — | private advisory | `gradio-app/gradio` | Embargoed — details on advisory publication | Mirko Stevic, Antonio Tinelli, Divergence Team |
 
 _Last updated: 2026-12-23. Update this table whenever a report status changes or a CVE ID is assigned._
 
