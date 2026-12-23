@@ -1,0 +1,26 @@
+# Divergence Team
+
+Security research team.
+
+## Team
+
+- **Mirko Stevic** — [@GhostCaptcha](https://github.com/GhostCaptcha)
+- **Antonio Tinelli**
+
+## Advisories & CVEs
+
+Maintained list of vulnerabilities reported by Divergence Team.
+
+| Status | CVE | GHSA / report | Project | Vulnerability | Reported by |
+|---|---|---|---|---|---|
+| CVE requested — pending | — | [GHSA-frr4-4vqg-hwf3](https://github.com/GhostCaptcha/quickzip/security/advisories/GHSA-frr4-4vqg-hwf3) | `quickzip` <= 0.1.0 | Zip Slip path traversal in `extract_archive()` | Mirko Stevic, Antonio Tinelli, Divergence Team |
+| Reported — issue [#4611](https://github.com/codalab/codalab-worksheets/issues/4611) | — | CodaLab Worksheets #4611 | `codalab-worksheets` <= 1.7.7 | Path traversal: `un_tar_directory()` containment check prefix bypass | Mirko Stevic, Antonio Tinelli, Divergence Team |
+| Reported — issue [#239](https://github.com/alephdata/memorious/issues/239) | — | Memorious #239 | `memorious` <= 2.6.5 | Path traversal in `extract_tar()` via nested `..` segments | Mirko Stevic, Antonio Tinelli, Divergence Team |
+
+_Last updated: 2026-12-23. Update this table whenever a report status changes or a CVE ID is assigned._
+
+## Maintainer notes
+
+- Add one row per advisory/CVE.
+- Put the CVE ID and link to the public advisory (GHSA / NVD / CVE.org) once assigned.
+- Keep affected version ranges and credit names current.
