@@ -27,6 +27,7 @@ Maintained list of vulnerabilities reported by Divergence Team.
 | Private report — triage (critical 9.6, embargoed) | — | private advisory | `argoproj/argo-workflows` | Embargoed — details on advisory publication | Mirko Stevic, Antonio Tinelli, Divergence Team |
 | Private report — triage (critical 10.0, embargoed) | — | private advisory | `prefecthq/prefect` | Embargoed — details on advisory publication | Mirko Stevic, Antonio Tinelli, Divergence Team |
 | Private report — triage (critical 9.0, embargoed) | — | private advisory | `ray-project/ray` | Embargoed — details on advisory publication | Mirko Stevic, Antonio Tinelli, Divergence Team |
+| Private report — triage (High 7.5, embargoed) | — | private advisory | `jupyterhub/jupyterhub` | Embargoed — details on advisory publication | Mirko Stevic, Antonio Tinelli, Divergence Team |
 
 _Last updated: 2026-12-23. Update this table whenever a report status changes or a CVE ID is assigned._
 
