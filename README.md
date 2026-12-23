@@ -5,7 +5,7 @@ Security research team.
 ## Team
 
 - **Mirko Stevic** — [@GhostCaptcha](https://github.com/GhostCaptcha)
-- **Antonio Tinelli**
+- **Antonio Giuseppe Tinelli**
 
 ## Advisories & CVEs
 
@@ -13,22 +13,22 @@ Maintained list of vulnerabilities reported by Divergence Team.
 
 | Status | CVE | GHSA / report | Project | Vulnerability | Reported by |
 |---|---|---|---|---|---|
-| CVE requested — pending | — | [GHSA-frr4-4vqg-hwf3](https://github.com/GhostCaptcha/quickzip/security/advisories/GHSA-frr4-4vqg-hwf3) | `quickzip` <= 0.1.0 | Zip Slip path traversal in `extract_archive()` | Mirko Stevic, Antonio Tinelli, Divergence Team |
-| Reported — issue [#4611](https://github.com/codalab/codalab-worksheets/issues/4611) | — | CodaLab Worksheets #4611 | `codalab-worksheets` <= 1.7.7 | Path traversal: `un_tar_directory()` containment check prefix bypass | Mirko Stevic, Antonio Tinelli, Divergence Team |
-| Reported — issue [#239](https://github.com/alephdata/memorious/issues/239) | — | Memorious #239 | `memorious` <= 2.6.5 | Path traversal in `extract_tar()` via nested `..` segments | Mirko Stevic, Antonio Tinelli, Divergence Team |
-| Private report — triage (embargoed) | — | private advisory | `signac` | Embargoed — details on advisory publication | Mirko Stevic, Antonio Tinelli, Divergence Team |
-| Private report — triage (critical 9.8, embargoed) | — | private advisory | `rtkbase` | Embargoed — details on advisory publication | Mirko Stevic, Antonio Tinelli, Divergence Team |
-| Private report — triage (High 7.5, embargoed) | — | private advisory | `nbviewer` | Embargoed — details on advisory publication | Mirko Stevic, Antonio Tinelli, Divergence Team |
-| Private report — triage (High 8.1, embargoed) | — | private advisory | `bunkerweb` | Embargoed — details on advisory publication | Mirko Stevic, Antonio Tinelli, Divergence Team |
-| Private report — triage (critical 9.8, embargoed) | — | private advisory | `openwrt/asu` | Embargoed — details on advisory publication | Mirko Stevic, Antonio Tinelli, Divergence Team |
-| Private report — triage (critical 9.9, embargoed) | — | private advisory | `bentoml/BentoML` | Embargoed — details on advisory publication | Mirko Stevic, Antonio Tinelli, Divergence Team |
-| Private report — triage (High 8.7, embargoed) | — | private advisory | `gradio-app/gradio` | Embargoed — details on advisory publication | Mirko Stevic, Antonio Tinelli, Divergence Team |
-| Private report — triage (critical 9.6, embargoed) | — | private advisory | `mlflow/mlflow` | Embargoed — details on advisory publication | Mirko Stevic, Antonio Tinelli, Divergence Team |
-| Private report — triage (critical 9.6, embargoed) | — | private advisory | `argoproj/argo-workflows` | Embargoed — details on advisory publication | Mirko Stevic, Antonio Tinelli, Divergence Team |
-| Private report — triage (critical 10.0, embargoed) | — | private advisory | `prefecthq/prefect` | Embargoed — details on advisory publication | Mirko Stevic, Antonio Tinelli, Divergence Team |
-| Private report — triage (critical 9.0, embargoed) | — | private advisory | `ray-project/ray` | Embargoed — details on advisory publication | Mirko Stevic, Antonio Tinelli, Divergence Team |
-| Private report — triage (High 7.5, embargoed) | — | private advisory | `jupyterhub/jupyterhub` | Embargoed — details on advisory publication | Mirko Stevic, Antonio Tinelli, Divergence Team |
-| Private report — email submitted (critical 9.0, embargoed) | — | email to security@airflow.apache.org | `apache/airflow` | Embargoed — details on publication | Mirko Stevic, Antonio Tinelli, Divergence Team |
+| CVE requested — pending | — | [GHSA-frr4-4vqg-hwf3](https://github.com/GhostCaptcha/quickzip/security/advisories/GHSA-frr4-4vqg-hwf3) | `quickzip` <= 0.1.0 | Zip Slip path traversal in `extract_archive()` | Mirko Stevic, Antonio Giuseppe Tinelli, Divergence Team |
+| Reported — issue [#4611](https://github.com/codalab/codalab-worksheets/issues/4611) | — | CodaLab Worksheets #4611 | `codalab-worksheets` <= 1.7.7 | Path traversal: `un_tar_directory()` containment check prefix bypass | Mirko Stevic, Antonio Giuseppe Tinelli, Divergence Team |
+| Reported — issue [#239](https://github.com/alephdata/memorious/issues/239) | — | Memorious #239 | `memorious` <= 2.6.5 | Path traversal in `extract_tar()` via nested `..` segments | Mirko Stevic, Antonio Giuseppe Tinelli, Divergence Team |
+| Private report — triage (embargoed) | — | private advisory | `signac` | Embargoed — details on advisory publication | Mirko Stevic, Antonio Giuseppe Tinelli, Divergence Team |
+| Private report — triage (critical 9.8, embargoed) | — | private advisory | `rtkbase` | Embargoed — details on advisory publication | Mirko Stevic, Antonio Giuseppe Tinelli, Divergence Team |
+| Private report — triage (High 7.5, embargoed) | — | private advisory | `nbviewer` | Embargoed — details on advisory publication | Mirko Stevic, Antonio Giuseppe Tinelli, Divergence Team |
+| Private report — triage (High 8.1, embargoed) | — | private advisory | `bunkerweb` | Embargoed — details on advisory publication | Mirko Stevic, Antonio Giuseppe Tinelli, Divergence Team |
+| Private report — triage (critical 9.8, embargoed) | — | private advisory | `openwrt/asu` | Embargoed — details on advisory publication | Mirko Stevic, Antonio Giuseppe Tinelli, Divergence Team |
+| Private report — triage (critical 9.9, embargoed) | — | private advisory | `bentoml/BentoML` | Embargoed — details on advisory publication | Mirko Stevic, Antonio Giuseppe Tinelli, Divergence Team |
+| Private report — triage (High 8.7, embargoed) | — | private advisory | `gradio-app/gradio` | Embargoed — details on advisory publication | Mirko Stevic, Antonio Giuseppe Tinelli, Divergence Team |
+| Private report — triage (critical 9.6, embargoed) | — | private advisory | `mlflow/mlflow` | Embargoed — details on advisory publication | Mirko Stevic, Antonio Giuseppe Tinelli, Divergence Team |
+| Private report — triage (critical 9.6, embargoed) | — | private advisory | `argoproj/argo-workflows` | Embargoed — details on advisory publication | Mirko Stevic, Antonio Giuseppe Tinelli, Divergence Team |
+| Private report — triage (critical 10.0, embargoed) | — | private advisory | `prefecthq/prefect` | Embargoed — details on advisory publication | Mirko Stevic, Antonio Giuseppe Tinelli, Divergence Team |
+| Private report — triage (critical 9.0, embargoed) | — | private advisory | `ray-project/ray` | Embargoed — details on advisory publication | Mirko Stevic, Antonio Giuseppe Tinelli, Divergence Team |
+| Private report — triage (High 7.5, embargoed) | — | private advisory | `jupyterhub/jupyterhub` | Embargoed — details on advisory publication | Mirko Stevic, Antonio Giuseppe Tinelli, Divergence Team |
+| Private report — email submitted (critical 9.0, embargoed) | — | email to security@airflow.apache.org | `apache/airflow` | Embargoed — details on publication | Mirko Stevic, Antonio Giuseppe Tinelli, Divergence Team |
 
 _Last updated: 2026-12-23. Update this table whenever a report status changes or a CVE ID is assigned._
 
