@@ -16,6 +16,7 @@ Maintained list of vulnerabilities reported by Divergence Team.
 | CVE requested — pending | — | [GHSA-frr4-4vqg-hwf3](https://github.com/GhostCaptcha/quickzip/security/advisories/GHSA-frr4-4vqg-hwf3) | `quickzip` <= 0.1.0 | Zip Slip path traversal in `extract_archive()` | Mirko Stevic, Antonio Tinelli, Divergence Team |
 | Reported — issue [#4611](https://github.com/codalab/codalab-worksheets/issues/4611) | — | CodaLab Worksheets #4611 | `codalab-worksheets` <= 1.7.7 | Path traversal: `un_tar_directory()` containment check prefix bypass | Mirko Stevic, Antonio Tinelli, Divergence Team |
 | Reported — issue [#239](https://github.com/alephdata/memorious/issues/239) | — | Memorious #239 | `memorious` <= 2.6.5 | Path traversal in `extract_tar()` via nested `..` segments | Mirko Stevic, Antonio Tinelli, Divergence Team |
+| Private report — triage | — | [GHSA-3f4c-crwp-9x84](https://github.com/glotzerlab/signac/security/advisories/GHSA-3f4c-crwp-9x84) | `signac` <= 2.4.2 (Python < 3.12) | Tar path traversal in `import_into_project()` (`tarfile.extractall` without filter) | Mirko Stevic, Antonio Tinelli, Divergence Team |
 
 _Last updated: 2026-12-23. Update this table whenever a report status changes or a CVE ID is assigned._
 
