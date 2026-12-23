@@ -18,6 +18,7 @@ Maintained list of vulnerabilities reported by Divergence Team.
 | Reported — issue [#239](https://github.com/alephdata/memorious/issues/239) | — | Memorious #239 | `memorious` <= 2.6.5 | Path traversal in `extract_tar()` via nested `..` segments | Mirko Stevic, Antonio Tinelli, Divergence Team |
 | Private report — triage | — | [GHSA-3f4c-crwp-9x84](https://github.com/glotzerlab/signac/security/advisories/GHSA-3f4c-crwp-9x84) | `signac` <= 2.4.2 (Python < 3.12) | Tar path traversal in `import_into_project()` (`tarfile.extractall` without filter) | Mirko Stevic, Antonio Tinelli, Divergence Team |
 | Private report — triage (critical 9.8) | — | [GHSA-vw73-g34q-r74c](https://github.com/Stefal/rtkbase/security/advisories/GHSA-vw73-g34q-r74c) | `rtkbase` <= 2.7.0 (unauth Socket.IO password change → login → update tar root script exec); v2.7.1 needs login (default `admin`, 8.8) | Update archive upload → root code execution / tar path traversal | Mirko Stevic, Antonio Tinelli, Divergence Team |
+| Private report — triage (High 7.5) | — | [GHSA-rpwj-4r77-2q7j](https://github.com/jupyter/nbviewer/security/advisories/GHSA-rpwj-4r77-2q7j) | `nbviewer` <= 1.0.1 | GitHub/Gist provider API path traversal leaks private repos/secret gists via deployment token | Mirko Stevic, Antonio Tinelli, Divergence Team |
 
 _Last updated: 2026-12-23. Update this table whenever a report status changes or a CVE ID is assigned._
 
