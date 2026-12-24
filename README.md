@@ -45,6 +45,7 @@ Maintained list of vulnerabilities reported by Divergence Team.
 | Private report — triage (embargoed) | — | private advisory | `mlcommons/peoples-speech` | Embargoed — details on advisory publication | Mirko Stevic, Antonio Giuseppe Tinelli, Divergence Team |
 | Private report — triage (embargoed) | — | private advisory | `tensorflow/tensorflow` | Embargoed — details on advisory publication | Mirko Stevic, Antonio Giuseppe Tinelli, Divergence Team |
 | Private report — triage (embargoed) | — | private advisory | `mlrun/mlrun` | Embargoed — details on advisory publication | Mirko Stevic, Antonio Giuseppe Tinelli, Divergence Team |
+| Private report — triage (embargoed) | — | private advisory | `envoyproxy/envoy` | Embargoed — details on advisory publication | Mirko Stevic, Antonio Giuseppe Tinelli, Divergence Team |
 
 _Last updated: 2026-12-23. Update this table whenever a report status changes or a CVE ID is assigned._
 
