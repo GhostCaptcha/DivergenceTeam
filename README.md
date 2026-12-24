@@ -35,6 +35,7 @@ Maintained list of vulnerabilities reported by Divergence Team.
 | Private report — triage (critical 9.9, embargoed) | — | private advisory | `argoproj/argo-events` | Embargoed — details on advisory publication | Mirko Stevic, Antonio Giuseppe Tinelli, Divergence Team |
 | Private report — triage (critical 9.0, embargoed) | — | private advisory | `celery/celery` | Embargoed — details on advisory publication | Mirko Stevic, Antonio Giuseppe Tinelli, Divergence Team |
 | Private report — triage (embargoed) | — | private advisory | `ceph/ceph` | Embargoed — details on advisory publication | Mirko Stevic, Antonio Giuseppe Tinelli, Divergence Team |
+| Private report — triage (embargoed) | — | private advisory | `shivasurya/code-pathfinder` | Embargoed — details on advisory publication | Mirko Stevic, Antonio Giuseppe Tinelli, Divergence Team |
 
 _Last updated: 2026-12-23. Update this table whenever a report status changes or a CVE ID is assigned._
 
