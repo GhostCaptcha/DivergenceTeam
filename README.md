@@ -40,6 +40,7 @@ Maintained list of vulnerabilities reported by Divergence Team.
 | Private report — triage (embargoed) | — | private advisory | `argoproj/argo-cd` | Embargoed — details on advisory publication | Mirko Stevic, Antonio Giuseppe Tinelli, Divergence Team |
 | Private report — triage (embargoed) | — | private advisory | `nats-io/nats-server` | Embargoed — details on advisory publication | Mirko Stevic, Antonio Giuseppe Tinelli, Divergence Team |
 | Private report — triage (embargoed) | — | private advisory | `vitessio/vitess` | Embargoed — details on advisory publication | Mirko Stevic, Antonio Giuseppe Tinelli, Divergence Team |
+| Private report — triage (embargoed) | — | private advisory | `ltex-plus/vscode-ltex-plus` | Embargoed — details on advisory publication | Mirko Stevic, Antonio Giuseppe Tinelli, Divergence Team |
 
 _Last updated: 2026-12-23. Update this table whenever a report status changes or a CVE ID is assigned._
 
